@@ -15,7 +15,7 @@ https://x.com/mick__net
 
 ## Document.Bot
 
-[Document.Bot](https://document.bot) | Ask AI across PDFs, Word docs, and spreadsheets.
+[Document.Bot](https://document.bot) \| Ask AI across PDFs, Word docs, and spreadsheets.
 
 Stop uploading files one by one into ChatGPT. Connect a local folder of PDFs, Word files, spreadsheets, and notes. Document.Bot indexes your workspace locally so you can find buried answers, inspect source citations, and draft reports or proposals from the files you already have.
 
@@ -23,7 +23,7 @@ Stop uploading files one by one into ChatGPT. Connect a local folder of PDFs, Wo
 
 ## BestTime.app
 
-[BestTime.app](https://besttime.app) | Foot Traffic Data API for visitor patterns in bars, shops, museums, etc. E.g. Find busy bars, quiet museums
+[BestTime.app](https://besttime.app) \| Foot Traffic Data API for visitor patterns in bars, shops, museums, etc. E.g. Find busy bars, quiet museums
 
 ![BestTime Foot Traffic data](https://blog.besttime.app/content/images/size/w2000/2021/03/radar-new-york-2.jpg)
 
